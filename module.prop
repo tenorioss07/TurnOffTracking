@@ -1,4 +1,7 @@
-id=TurnOffSensors
-name=Turn Off Sensors
-author=WhoFoss
-description=Ativa/desativa o sensor_privacy (câmera e microfone) via botão de Ação no KernelSU. Detecta automaticamente o código de serviço conforme a versão do Android (10 a 16).
+id=TurnOffTracking
+name=Turn Off Tracking
+version=v1.0.0
+versionCode=100
+author=Tenório & WhoFoss
+updateJson=
+description=A user-friendly module that helps you with privacy.
