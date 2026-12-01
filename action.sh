@@ -11,7 +11,7 @@ fi
 # Determina o código de transação pela versão do Android
 ANDROID_VERSION=$(getprop ro.build.version.release)
 case "$ANDROID_VERSION" in
-    13|14|15|16) SERVICE_CODE=9 ;;
+    13|14|15|16|17) SERVICE_CODE=9 ;;
     12)          SERVICE_CODE=8 ;;
     10|11)       SERVICE_CODE=4 ;;
     *)
