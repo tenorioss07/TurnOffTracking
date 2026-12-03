@@ -142,6 +142,12 @@ toggle_sensor_privacy() {
     fi
 }
 
+# Executa a ação solicitada, se houver
+if [ "$ACTION" = "toggle" ]; then
+    toggle_sensor_privacy
+    exit 0
+fi
+
 # Função que bloqueia os sensores, camera e microfone ao bloquear a tela
 lock_sensors() {
     # Evita executar duas vezes na mesma sessão de bloqueio
@@ -223,7 +229,7 @@ unlock_sensors() {
     notify "Sensor Privacy" "Tela ligada — LIBERADOS"
 }
 
-# Função que reinicia o dispositivo automaticamente sempre que bater as 00:00
+# Função que reinicia o dispositivo automaticamente
 auto_reboot() {
     REBOOT_AFTER=21600
     LOCKED_SINCE=0
